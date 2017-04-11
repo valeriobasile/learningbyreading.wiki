@@ -1,11 +1,11 @@
 ## Context
-KNEWS extracts its frame types starting from the output of Boxer and UKB (or alternatively Babelfy). WordNet synsets from UKB are aligned to the event predicate symbol from Boxer, then the WordNet synsets are mapped to FrameNet frames using a pre-existent mapping [file](https://github.com/valeriobasile/learningbyreading/blob/master/resources/framenet-wordnet-map.txt). However, this mapping is still small. Recently, STLab developed new mappings within Framester and made them [available](https://github.com/framester/Framester/tree/master/fn-babelnet-mappings).
+KNEWS extracts its frame types starting from the output of Boxer and UKB (or alternatively Babelfy). WordNet synsets from UKB are aligned to the event predicate symbol from Boxer, then the WordNet synsets are mapped to FrameNet frames using a pre-existent [mapping file](https://github.com/valeriobasile/learningbyreading/blob/master/resources/framenet-wordnet-map.txt). However, this mapping is still small. Recently, STLab developed new mappings within Framester and made [them available](https://github.com/framester/Framester/tree/master/fn-babelnet-mappings).
 
 ## Objectives
-The main objective of this experiment is to evaluate which of these mappings offers a better coverage in terms  of number of frame instances, frame types, role types and element types.
+The main objective of this experiment is to evaluate which of these mappings offer better coverage in terms  of number of frame instances, frame types, roles and elements.
 
 ## Results
-In this experiment, we  used a collection of 1600 documents
+In this experiment, we used KNEWS to extract frames over a collection of 1600 documents.
 **Knews Mappings**
 
 |      Item | All values | Unique values |
