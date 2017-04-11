@@ -1,3 +1,5 @@
+<center>
+
 |      Item | All values | Unique values |
 |----------:|-----------:|--------------:|
 | Instances |     114517 |        114517 |
@@ -14,3 +16,4 @@
 |     Roles |     154095 |           222 |
 
 
+</center>
