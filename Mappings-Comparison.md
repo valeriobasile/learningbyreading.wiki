@@ -4,8 +4,11 @@ KNEWS extracts its frame types starting from the output of Boxer and UKB (or alt
 ## Objectives
 The main objective of this experiment is to evaluate which of these mappings offer better coverage in terms  of number of frame instances, frame types, roles and elements.
 
+## Experiment
+In this experiment, we used KNEWS to extract frames over a collection of 1653 documents using the both mapping options (Knews mappings and Framester mappings). For this, we created a [new branch](https://github.com/valeriobasile/learningbyreading/tree/new_mappings) where is possible to select the mapping to be used just changing the configuration in this [file](https://github.com/valeriobasile/learningbyreading/blob/new_mappings/config/mapping.conf).
+
 ## Results
-In this experiment, we used KNEWS to extract frames over a collection of 1600 documents.
+
 **Knews Mappings**
 
 |      Item | All values | Unique values |
