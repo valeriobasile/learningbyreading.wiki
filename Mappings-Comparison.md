@@ -45,27 +45,27 @@ Output samples for three frames:
 **Knews**
 
 http://framebase.org/ns/frame-Commerce_buy-buy.v<br/>
-http://framebase.org/ns/fe-Buyer
-http://framebase.org/ns/fe-Goods
+http://framebase.org/ns/fe-Buyer<br/>
+http://framebase.org/ns/fe-Goods<br/>
 
-http://framebase.org/ns/frame-Attack-lay.v .
-http://framebase.org/ns/fe-Assailant
-http://framebase.org/ns/fe-Victim
+http://framebase.org/ns/frame-Attack-lay.v<br/>
+http://framebase.org/ns/fe-Assailant<br/>
+http://framebase.org/ns/fe-Victim<br/>
 
-http://framebase.org/ns/frame-Being_named-move.v
-http://framebase.org/ns/fe-Speaker
-http://framebase.org/ns/fe-Entity
+http://framebase.org/ns/frame-Being_named-move.v<br/>
+http://framebase.org/ns/fe-Speaker<br/>
+http://framebase.org/ns/fe-Entity<br/>
 
 **Framester**
 
-http://framebase.org/ns/frame-Commerce_buy-buy.v
-http://framebase.org/ns/fe-Buyer
-http://framebase.org/ns/fe-Goods
+http://framebase.org/ns/frame-Commerce_buy-buy.v<br/>
+http://framebase.org/ns/fe-Buyer<br/>
+http://framebase.org/ns/fe-Goods<br/>
 
-http://framebase.org/ns/frame-Attack-lay.v
-http://framebase.org/ns/fe-Assailant
-http://framebase.org/ns/fe-Victim
+http://framebase.org/ns/frame-Attack-lay.v<br/>
+http://framebase.org/ns/fe-Assailant<br/>
+http://framebase.org/ns/fe-Victim<br/>
 
-http://framebase.org/ns/frame-Being_named-move.v
-http://framebase.org/ns/fe-Speaker
-http://framebase.org/ns/fe-Entity
+http://framebase.org/ns/frame-Being_named-move.v<br/>
+http://framebase.org/ns/fe-Speaker<br/>
+http://framebase.org/ns/fe-Entity<br/>
