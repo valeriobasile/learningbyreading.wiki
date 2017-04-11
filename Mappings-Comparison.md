@@ -44,8 +44,7 @@ Output samples for three frames:
 
 **Knews**
 
-http://framebase.org/ns/frame-Commerce_buy-buy.v
-
+http://framebase.org/ns/frame-Commerce_buy-buy.v<br/>
 http://framebase.org/ns/fe-Buyer
 http://framebase.org/ns/fe-Goods
 
