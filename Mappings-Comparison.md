@@ -17,6 +17,7 @@
 |     Roles |     154095 |           222 |
 
 **Resources**
+
 |    Item | WordNet | BabelNet |
 |--------:|--------:|---------:|
 |  Frames |     881 |      870 |
