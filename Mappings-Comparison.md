@@ -15,3 +15,11 @@
 |     Types |      95347 |          2013 |
 |  Elements |     154095 |          3824 |
 |     Roles |     154095 |           222 |
+
+**Resources**
+|    Item | WordNet | BabelNet |
+|--------:|--------:|---------:|
+|  Frames |     881 |      870 |
+| Synsets |    9080 |     8169 |
+
+
