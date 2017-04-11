@@ -1,7 +1,4 @@
-FORMAT: 1A
-HOST: http://www.google.com
-<center>
-
+**Knews Mappings**
 |      Item | All values | Unique values |
 |----------:|-----------:|--------------:|
 | Instances |     114517 |        114517 |
@@ -9,7 +6,7 @@ HOST: http://www.google.com
 |  Elements |     154422 |          3830 |
 |     Roles |     154422 |           222 |
 
-
+**Framester Mappings**
 |      Item | All values | Unique values |
 |----------:|-----------:|--------------:|
 | Instances |     114212 |        114212 |
