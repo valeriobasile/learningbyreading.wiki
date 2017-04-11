@@ -36,3 +36,33 @@ In Table 1 and Table 2 are showed some statistics in the identification of frame
 | Synsets |    9080 |     8169 |
 
 
+In qualitative terms, apparently the results are equivalent. In the outputs of these mappings, frames have similar structures (elements and roles).
+So, talking in terms of recall/coverage and precision, apparently Knews mappings offer a slightly better coverage than Framester but their precisions are equivalents.
+
+Outputs for three frames:
+
+**Knews**
+http://framebase.org/ns/frame-Commerce_buy-buy.v
+http://framebase.org/ns/fe-Buyer
+http://framebase.org/ns/fe-Goods
+
+http://framebase.org/ns/frame-Attack-lay.v .
+http://framebase.org/ns/fe-Assailant
+http://framebase.org/ns/fe-Victim
+
+http://framebase.org/ns/frame-Being_named-move.v
+http://framebase.org/ns/fe-Speaker
+http://framebase.org/ns/fe-Entity
+
+**Framester**
+http://framebase.org/ns/frame-Commerce_buy-buy.v
+http://framebase.org/ns/fe-Buyer
+http://framebase.org/ns/fe-Goods
+
+http://framebase.org/ns/frame-Attack-lay.v
+http://framebase.org/ns/fe-Assailant
+http://framebase.org/ns/fe-Victim
+
+http://framebase.org/ns/frame-Being_named-move.v
+http://framebase.org/ns/fe-Speaker
+http://framebase.org/ns/fe-Entity
