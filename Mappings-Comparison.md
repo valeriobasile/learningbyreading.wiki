@@ -8,6 +8,7 @@ The main objective of this experiment is to evaluate which of these mappings off
 In this experiment, we used KNEWS to extract frames over a collection of 1653 documents using the both mapping options (Knews mappings and Framester mappings). For this, we created a [new branch](https://github.com/valeriobasile/learningbyreading/tree/new_mappings) where is possible to select the mapping to be used just changing the configuration in this [file](https://github.com/valeriobasile/learningbyreading/blob/new_mappings/config/mapping.conf).
 
 ### Results
+In Table 1 and Table 2 are showed some statistics in the identification of frame instances, frame types, roles and elements using both mappings. As we can see, Knews mappings offer a slightly better coverage in the identification of these items.
 
 **Table 1:** Knews Mappings
 
