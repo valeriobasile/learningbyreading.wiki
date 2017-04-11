@@ -17,7 +17,9 @@ In this experiment, we used KNEWS to extract frames over a collection of 1653 do
 |     Types |      97154 |          2274 |
 |  Elements |     154422 |          3830 |
 |     Roles |     154422 |           222 |
+
 Table 1: **Knews Mappings**
+
 **Framester Mappings**
 
 |      Item | All values | Unique values |
